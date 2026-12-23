@@ -1,0 +1,28 @@
+[project]
+name = "alaro-compare"
+version = "0.1.0"
+description = "Compare two documents on your computer with Alaro Compare, from a terminal or as a local MCP server"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+alaro-compare = "alaro_compare.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alaro_compare"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4,<9",
+]
+
+[tool.ty.environment]
+# A plugin runs the package with whatever python3 the computer has, such as Python 3.9 on a Mac.
+python-version = "3.9"

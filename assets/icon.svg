@@ -1,0 +1,8 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+  <title>Compare</title>
+  <rect fill="#FF7627" height="96" width="96" />
+  <rect fill="#FDFCFB" height="78" width="66" x="15" y="9" />
+  <rect fill="#101011" height="10" width="30" x="26" y="23" />
+  <rect fill="#B42318" height="10" width="44" x="26" y="43" />
+  <rect fill="#1D4ED8" height="10" width="44" x="26" y="63" />
+</svg>

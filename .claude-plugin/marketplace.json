@@ -1,0 +1,15 @@
+{
+  "name": "alaro",
+  "description": "Alaro's tools for AI assistants.",
+  "owner": {
+    "name": "Alaro",
+    "url": "https://alaro.ai"
+  },
+  "plugins": [
+    {
+      "name": "alaro-compare",
+      "source": "./",
+      "description": "Compare two versions of a document on your computer with Alaro Compare."
+    }
+  ]
+}

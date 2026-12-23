@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "alaro-compare",
+  "version": "0.1.0",
+  "description": "Compare two versions of a document on your computer with Alaro Compare. It saves a redline PDF, a Word document with the changes as tracked changes, and the list of changes as JSON.",
+  "author": {
+    "name": "Alaro",
+    "url": "https://alaro.ai"
+  },
+  "homepage": "https://compare.alaro.ai",
+  "repository": "https://github.com/alaro-ai/alaro-compare",
+  "license": "MIT",
+  "keywords": ["compare", "redline", "documents", "docx", "pdf", "tracked changes"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Alaro Compare",
+        "shortDescription": "Redline two documents",
+        "longDescription": "Alaro Compare shows what changed between two versions of a document. Name two Word documents (.docx) or PDFs on your computer, or one of each, and it saves a redline PDF, a Word document with the changes as tracked changes, and the list of changes as JSON, beside the later version. The two documents are sent to the Alaro Compare service to be compared. No sign-up. No documents stored.",
+        "developerName": "Alaro",
+        "category": "Productivity",
+        "websiteURL": "https://compare.alaro.ai",
+        "supportURL": "https://www.alaro.ai/support",
+        "privacyPolicyURL": "https://www.alaro.ai/legal/privacy-policy",
+        "termsOfServiceURL": "https://www.alaro.ai/legal/terms-of-use",
+        "defaultPrompt": [
+          "Compare lease v1.docx with lease v2.docx and save a redline.",
+          "What changed between these two versions of the contract?"
+        ],
+        "brandColor": "#FF7627",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}
