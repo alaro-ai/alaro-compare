@@ -16,6 +16,6 @@
   },
   "icon": "./assets/icon.svg",
   "supportUrl": "https://www.alaro.ai/support",
-  "privacyPolicyUrl": "https://www.alaro.ai/legal/privacy-policy",
-  "termsOfServiceUrl": "https://www.alaro.ai/legal/terms-of-use"
+  "privacyPolicyUrl": "https://compare.alaro.ai/privacy",
+  "termsOfServiceUrl": "https://compare.alaro.ai/terms"
 }

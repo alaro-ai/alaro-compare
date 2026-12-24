@@ -21,8 +21,8 @@
         "category": "Productivity",
         "websiteURL": "https://compare.alaro.ai",
         "supportURL": "https://www.alaro.ai/support",
-        "privacyPolicyURL": "https://www.alaro.ai/legal/privacy-policy",
-        "termsOfServiceURL": "https://www.alaro.ai/legal/terms-of-use",
+        "privacyPolicyURL": "https://compare.alaro.ai/privacy",
+        "termsOfServiceURL": "https://compare.alaro.ai/terms",
         "defaultPrompt": [
           "Compare lease v1.docx with lease v2.docx and save a redline.",
           "What changed between these two versions of the contract?"
