@@ -6,7 +6,7 @@ Compare two versions of a document with Alaro Compare. It reads Word documents (
 - a Word document with the changes as tracked changes, to accept or reject in Word,
 - the list of changes as JSON, which the assistant uses to tell you what changed.
 
-This plugin is one skill, `compare-documents`. It has no server and runs no code of its own. When you ask the assistant to compare two documents, the skill has it ask you first, unless you asked for Alaro Compare by name, then send the two files with `curl` to the Alaro Compare service at https://compare.alaro.ai/api/v1/compare, unzip the answer and save the three files beside the later version. The skill sends nothing else and installs nothing.
+This plugin is one skill, `compare-documents`. It has no server and runs no code of its own. When you ask the assistant to compare two documents, the skill has it ask you first, unless you asked for Alaro Compare by name, then send the two files with `curl` to the Alaro Compare service at https://compare.alaro.ai/api/v1/compare, unzip the answer and save the three files beside the later version. The skill sends nothing else and adds no software to your computer.
 
 ## What is sent, and what is kept
 
@@ -16,22 +16,9 @@ The two documents you ask to compare are uploaded to https://compare.alaro.ai. T
 
 Internet access to compare.alaro.ai, `curl`, and a way to unzip a file. If your assistant runs commands in a sandbox that blocks the internet, allow compare.alaro.ai in its settings, or compare the documents yourself at https://compare.alaro.ai.
 
-## Install
+## Add it to your assistant
 
-As a plugin in Claude Code:
-
-```sh
-claude plugin marketplace add alaro-ai/alaro-compare
-claude plugin install alaro-compare@alaro
-```
-
-As a plugin in Codex:
-
-```sh
-codex plugin marketplace add alaro-ai/alaro-compare
-```
-
-Then enter `/plugins` in Codex, install Alaro Compare from the Alaro marketplace, and start a new session.
+The steps that add it to Claude Code or Codex are at https://compare.alaro.ai/llms.txt.
 
 ## Use it
 

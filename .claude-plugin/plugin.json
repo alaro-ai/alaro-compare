@@ -1,7 +1,7 @@
 {
   "name": "alaro-compare",
   "displayName": "Alaro Compare",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Compare two versions of a Word document or PDF with Alaro Compare, and get a redline PDF, a Word document with the changes as tracked changes, and the list of changes.",
   "author": {
     "name": "Alaro",
