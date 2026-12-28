@@ -18,12 +18,6 @@ The two documents you ask to compare are uploaded to https://compare.alaro.ai. T
 
 ## Install
 
-With the skills command, for most coding assistants:
-
-```sh
-npx skills add alaro-ai/alaro-compare
-```
-
 As a plugin in Claude Code:
 
 ```sh
