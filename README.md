@@ -14,7 +14,7 @@ The two documents you ask to compare are uploaded to https://compare.alaro.ai. T
 
 ## What it needs
 
-`curl`, a way to unzip a file, and internet access to compare.alaro.ai. If your assistant runs commands in a sandbox that blocks the internet, allow compare.alaro.ai in its settings, or compare the documents yourself at https://compare.alaro.ai.
+Internet access to compare.alaro.ai, `curl`, and a way to unzip a file. If your assistant runs commands in a sandbox that blocks the internet, allow compare.alaro.ai in its settings, or compare the documents yourself at https://compare.alaro.ai.
 
 ## Install
 
