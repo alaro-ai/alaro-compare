@@ -9,7 +9,7 @@
     {
       "name": "alaro-compare",
       "source": "./",
-      "description": "Compare two versions of a document on your computer with Alaro Compare."
+      "description": "Compare two versions of a document with Alaro Compare."
     }
   ]
 }

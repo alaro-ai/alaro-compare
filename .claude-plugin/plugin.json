@@ -1,8 +1,8 @@
 {
   "name": "alaro-compare",
   "displayName": "Alaro Compare",
-  "version": "0.1.0",
-  "description": "Compare two versions of a document on your computer with Alaro Compare. It saves a redline PDF, a Word document with the changes as tracked changes, and the list of changes as JSON.",
+  "version": "0.2.0",
+  "description": "Compare two versions of a Word document or PDF with Alaro Compare, and get a redline PDF, a Word document with the changes as tracked changes, and the list of changes.",
   "author": {
     "name": "Alaro",
     "url": "https://alaro.ai"
@@ -10,10 +10,14 @@
   "homepage": "https://compare.alaro.ai",
   "repository": "https://github.com/alaro-ai/alaro-compare",
   "license": "MIT",
-  "keywords": ["compare", "redline", "documents", "docx", "pdf", "tracked changes"],
-  "network": {
-    "hosts": ["compare.alaro.ai"]
-  },
+  "keywords": [
+    "compare",
+    "redline",
+    "documents",
+    "docx",
+    "pdf",
+    "tracked changes"
+  ],
   "icon": "./assets/icon.svg",
   "supportUrl": "https://www.alaro.ai/support",
   "privacyPolicyUrl": "https://compare.alaro.ai/privacy",

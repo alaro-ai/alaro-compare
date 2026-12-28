@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "alaro-compare",
-  "version": "0.1.0",
-  "description": "Compare two versions of a document on your computer with Alaro Compare. It saves a redline PDF, a Word document with the changes as tracked changes, and the list of changes as JSON.",
+  "version": "0.2.0",
+  "description": "Compare two versions of a Word document or PDF with Alaro Compare, and get a redline PDF, a Word document with the changes as tracked changes, and the list of changes.",
   "author": {
     "name": "Alaro",
     "url": "https://alaro.ai"
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Alaro Compare",
         "shortDescription": "Redline two documents",
-        "longDescription": "Alaro Compare shows what changed between two versions of a document. Name two Word documents (.docx) or PDFs on your computer, or one of each, and it saves a redline PDF, a Word document with the changes as tracked changes, and the list of changes as JSON, beside the later version. The two documents are sent to the Alaro Compare service to be compared. No sign-up. No documents stored.",
+        "longDescription": "Alaro Compare shows what changed between two versions of a document. Give it two Word documents (.docx) or PDFs, or one of each, and it returns a redline PDF that marks each insertion, deletion and moved passage, a Word document with the changes as tracked changes to accept or reject, and the list of changes, so the assistant can tell you what changed clause by clause. The two documents are sent to the Alaro Compare service at compare.alaro.ai to be compared. No sign-up. No documents stored.",
         "developerName": "Alaro",
         "category": "Productivity",
         "websiteURL": "https://compare.alaro.ai",
